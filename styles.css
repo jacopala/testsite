@@ -26,3 +26,11 @@ img {
     p {color: lime;}
     color: magenta;
 }
+#about {
+    p {color: cyan;}
+    color: yellow;
+}
+#contact {
+    p {color: orange;}
+    color: cyan;
+}
