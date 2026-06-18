@@ -39,10 +39,28 @@ body {
     box-shadow: 
         inset 5px 5px 7px #00ff00;
     margin: auto;
+    margin-top: 20px;
 }
 .circle:hover {
     background-color: #00ff00;
 }
 .circle:active {
     background-color: #0000ff;
+}
+.square{
+    height: 100px;
+    width: 100px;
+    background-color: #ff0000;
+    box-shadow: 
+        inset 5px 5px 7px #00ff00;
+    margin: auto;
+    margin-top: 20px;
+    transform: translateX(50px);
+}
+.square:hover {
+    background-color: #00ff00;
+}
+.square:active {
+    background-color: #0000ff;
+    transform: translateX(100px) translateY(50px);
 }
